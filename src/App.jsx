@@ -30,15 +30,19 @@ function App() {
       <Metodologia />
       <Cronograma />
       <EquipoAliados />
+      {/* OCULTO (donaciones): seccion de Donadores desactivada de forma reversible.
       <Donadores donantes={donantes} />
+      */}
       <Convocatoria />
       <Footer />
 
+      {/* OCULTO (donaciones): modal de donacion desactivado de forma reversible.
       <DonarModal
         open={donarOpen}
         onClose={() => setDonarOpen(false)}
         onDonacionCompletada={handleDonacionCompletada}
       />
+      */}
       <ConvocatoriaModal open={convocatoriaOpen} onClose={() => setConvocatoriaOpen(false)} />
     </div>
   )

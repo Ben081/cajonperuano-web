@@ -68,12 +68,14 @@ export default function Hero({ onDonar }) {
             >
               Conocer el proyecto
             </a>
+            {/* OCULTO (donaciones): boton "Apoyar con una donacion" desactivado de forma reversible.
             <button
               onClick={onDonar}
               className="rounded-lg border border-meter/60 px-6 py-3.5 font-mono text-sm font-semibold text-cream transition-colors duration-200 hover:bg-meter/15"
             >
               Apoyar con una donación
             </button>
+            */}
           </div>
         </motion.div>
 

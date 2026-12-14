@@ -10,7 +10,8 @@ const NAV = [
   { href: '#album', label: 'Álbum' },
   { href: '#metodologia', label: 'Metodología' },
   { href: '#cronograma', label: 'Cronograma' },
-  { href: '#donadores', label: 'Donadores' },
+  // OCULTO (donaciones): se desactiva el acceso a "Donadores" de forma reversible.
+  // { href: '#donadores', label: 'Donadores' },
 ]
 
 export default function Header({ onDonar, onConvocatoria }) {
@@ -42,12 +43,14 @@ export default function Header({ onDonar, onConvocatoria }) {
           >
             Convocatoria
           </button>
+          {/* OCULTO (donaciones): boton "Donar" desactivado de forma reversible.
           <button
             onClick={onDonar}
             className="rounded-full bg-copper px-5 py-2 font-mono text-[12.5px] font-semibold text-cream shadow-[0_0_0_1px_rgba(194,112,61,0.4)] transition-colors duration-200 hover:bg-copper-bright"
           >
             Donar
           </button>
+          */}
         </div>
 
         <button className="md:hidden text-cream" onClick={() => setOpen((o) => !o)} aria-label="Abrir menú">
@@ -81,12 +84,14 @@ export default function Header({ onDonar, onConvocatoria }) {
               >
                 Convocatoria
               </button>
+              {/* OCULTO (donaciones): boton "Donar" movil desactivado de forma reversible.
               <button
                 onClick={() => { setOpen(false); onDonar() }}
                 className="mt-2 rounded-full bg-copper px-5 py-2.5 text-center font-mono text-sm font-semibold text-cream transition-colors duration-200 hover:bg-copper-bright"
               >
                 Donar
               </button>
+              */}
             </div>
           </motion.div>
         )}

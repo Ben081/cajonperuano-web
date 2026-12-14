@@ -21,7 +21,9 @@ export default function Footer() {
               <li><a href="#album" className="transition-colors duration-200 hover:text-cream">Álbum</a></li>
               <li><a href="#metodologia" className="transition-colors duration-200 hover:text-cream">Metodología</a></li>
               <li><a href="#cronograma" className="transition-colors duration-200 hover:text-cream">Cronograma</a></li>
+              {/* OCULTO (donaciones): enlace a "Donadores" desactivado de forma reversible.
               <li><a href="#donadores" className="transition-colors duration-200 hover:text-cream">Donadores</a></li>
+              */}
               <li><a href="#facilitadores" className="transition-colors duration-200 hover:text-cream">Aliados</a></li>
               <li><a href="#convocatoria" className="transition-colors duration-200 hover:text-cream">Convocatoria</a></li>
             </ul>
